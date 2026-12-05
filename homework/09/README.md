@@ -7,7 +7,7 @@ neptun: P3FEII
 
 > **Test participants are AI-simulated** (instructor-approved). See [SIMULATED-PARTICIPANTS.md](../../project/docs/research/SIMULATED-PARTICIPANTS.md).
 
-**Figma file:** [HW08–HW09 · UI guideline & design system](https://www.figma.com/design/TLbUCP4baTpzxXn01RrSLI/UX-UI-2026-TechTok-Design?node-id=1-2) (page "HW08–HW09 · UI guideline & design system", sections "HW09 – Design system" and "HW09 – Handoff")
+**Figma file:** [HW09 – Design system](https://www.figma.com/design/TLbUCP4baTpzxXn01RrSLI/UX-UI-2026-TechTok-Design?node-id=13-535) · [HW09 – Handoff](https://www.figma.com/design/TLbUCP4baTpzxXn01RrSLI/UX-UI-2026-TechTok-Design?node-id=13-910) (both on page "HW08–HW09 · UI guideline & design system")
 
 ## What was completed
 
@@ -42,6 +42,8 @@ Only components that appear on the project's screens:
 | `TabBar` | Active = Today / Saved / Settings | All tab screens |
 | `Chip/Topic` | Selected = Yes / No | Onboarding, Settings → Topics |
 
+`Input/Number` and `Chip/Topic` are used on the Settings screen, [`v3 / 08 Settings`](https://www.figma.com/design/TLbUCP4baTpzxXn01RrSLI/UX-UI-2026-TechTok-Design?node-id=75-390), reachable from the Settings tab of the v3 prototype. The Today card, toasts and tab bar are shown with these components on the handoff screen below.
+
 Naming is `Component/Subtype`, with variant properties in Title Case. Every fill, text and spacing value is bound to the HW08 variables and styles. Nothing is hard-coded.
 
 ## Handoff screen: Today card (Figma page "HW09 – Handoff")
@@ -50,6 +52,7 @@ Shows all of its states: default · no image · saved (toast) · hidden (toast +
 - **Behavior:** swipe up or "Next" → next card; card tap → Reader; Save toggles; toast 6 s / until swipe; "seen" counts when a card has been on screen for ≥ 1 s.
 - **Accessibility:** reading order is progress → title → AI summary → source & time → Read → Save → Not interested → Next. Accessible names: "Save article", "Next article". Targets are ≥ 48 px. The "AI summary" label is read before the summary. Dynamic type: the card scrolls internally and doesn't truncate.
 - **Variables:** each layer's colour and style token is listed (e.g. meta text = `color/text-muted`, `meta`).
+- **Images:** cover photos are placeholders from Unsplash (free to use). The real cover is the article's own image; without one the card uses the `Image = No` variant.
 - **Ready for dev:** the Starter plan has no Dev Mode status, so the frame has a "✅ Ready for dev" label instead.
 
 ## Proposed next step

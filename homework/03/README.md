@@ -7,7 +7,7 @@ neptun: P3FEII
 
 > **Status: confirmed.** All findings below were checked by hand on my own phone in the Inshorts app on 2026-11-20, including the screen-reader check for A2 and the large-font check for A3. They are not simulated. Screenshots are in [`screenshots/`](screenshots/) and in the Figma audit section; contrast values were measured from the screenshot pixels.
 
-**Figma file:** [HW03 Audit · HW10 Slides](https://www.figma.com/design/TLbUCP4baTpzxXn01RrSLI/UX-UI-2026-TechTok-Design?node-id=1-3) (section "HW03 – Audit")
+**Figma file:** [HW03 – Audit](https://www.figma.com/design/TLbUCP4baTpzxXn01RrSLI/UX-UI-2026-TechTok-Design?node-id=13-1222) (page "HW03 Audit · HW10 Slides")
 
 ## Context
 
@@ -31,14 +31,6 @@ Severity: 1 = cosmetic, 2 = minor, 3 = major, 4 = blocks the task.
 | A1 | Meta text and "Tap to know more" bar ([screenshot](screenshots/a1-contrast.jpg); also [U2](screenshots/u2-meta-row.jpg)) | **Measured on the screenshots:** meta text #A7A7A7 on #FFFFFF = **2.41:1**. On a card whose media failed to load, the "Tap to know more / Tap here" text is #D9D9D9 on #B3B3B3 = **1.49:1**, so it looks disabled. (Summary text #5F5F5F on white = 6.39:1 passes.) | WCAG 1.4.3 Contrast (Minimum), 4.5:1 for small text · Nielsen #9 (the failed-media state only says "Couldn't load Media") | Source credibility, which Dóra uses to judge clickbait, is hard to read outdoors, and the way to the full story disappears on the error card. | Meta text ≥ 4.5:1. Keep the read-more action at full contrast in every state. |
 | A2 | Whole task with **TalkBack** (Android), checked by hand on 2026-11-20 ([screenshot](screenshots/a2-talkback.jpg)) | **Result: pass, no problem found.** The icon buttons are announced with a description (bookmark, and the profile tab as "profile icon" with its position), and the next story can be reached with TalkBack on (two-finger swipe up). | WCAG 4.1.2 Name, Role, Value · 2.1.1 / 2.5.1 (operable without the single-finger swipe) | None observed. The positive result is a pattern to keep: my own icon buttons need names too. | Keep: name every icon button. (My design adds a visible "Next" button, which also helps people who don't use a screen reader, see U5.) |
 | A3 | Card text with the phone's **Font size set to maximum** (Samsung, Settings → Display → Font size and style), checked by hand on 2026-11-20 ([screenshot](screenshots/a3-largest-font.jpg)) | **The app ignores the system font size.** The summary text is exactly the same size as at the default setting: measured on the screenshots, the line height is 68 px in both (compare [U2](screenshots/u2-meta-row.jpg)). Nothing is cut off, but only because nothing grows. | WCAG 1.4.4 Resize Text | Users with low vision who rely on a bigger system font get no help, and the summary is the whole value of the card. | Size text in sp so it follows the system setting, and let the summary reflow and scroll inside the card. Don't use fixed-height text boxes. |
-
-## Manual check: how to do A2 (≈10 min, required)
-
-1. Android: Settings → Accessibility → TalkBack → On. iOS: Settings → Accessibility → VoiceOver.
-2. Open Inshorts. Swipe right with one finger to move through elements, and double-tap to activate.
-3. Try the task: reach the second story and open its full article.
-4. Write down what you hear for each icon button, and whether you could reach the next card. Take screenshots.
-5. Turn the screen reader off (same path; on iOS, triple-click the side button if you set the shortcut).
 
 ## Deceptive patterns and fair alternatives
 

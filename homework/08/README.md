@@ -7,7 +7,9 @@ neptun: P3FEII
 
 > **Test participants are AI-simulated** (instructor-approved). See [SIMULATED-PARTICIPANTS.md](../../project/docs/research/SIMULATED-PARTICIPANTS.md). The contrast values in the guideline are calculated, not simulated.
 
-**Updated prototype (v3):** [Main task – v3](https://www.figma.com/proto/TLbUCP4baTpzxXn01RrSLI/UX-UI-2026-TechTok-Design?node-id=4-430&starting-point-node-id=4%3A430) · [frames](https://www.figma.com/design/TLbUCP4baTpzxXn01RrSLI/UX-UI-2026-TechTok-Design?node-id=4-427) · **UI guideline:** [HW08–HW09 · UI guideline & design system](https://www.figma.com/design/TLbUCP4baTpzxXn01RrSLI/UX-UI-2026-TechTok-Design?node-id=1-2) (section "HW08 – UI guideline")
+**Updated prototype (v3):** [Main task – v3](https://www.figma.com/proto/TLbUCP4baTpzxXn01RrSLI/UX-UI-2026-TechTok-Design?node-id=4-430&starting-point-node-id=4%3A430) · [frames](https://www.figma.com/design/TLbUCP4baTpzxXn01RrSLI/UX-UI-2026-TechTok-Design?node-id=4-427) · **UI guideline:** [HW08 – UI guideline](https://www.figma.com/design/TLbUCP4baTpzxXn01RrSLI/UX-UI-2026-TechTok-Design?node-id=13-663) (page "HW08–HW09 · UI guideline & design system")
+
+> **Colour and dark mode:** v3 uses the guideline below: every fill and stroke is bound to a `light/*` colour variable. A dark copy, [Main task – v3 dark](https://www.figma.com/proto/TLbUCP4baTpzxXn01RrSLI/UX-UI-2026-TechTok-Design?node-id=75-436&starting-point-node-id=75%3A436) ([frames](https://www.figma.com/design/TLbUCP4baTpzxXn01RrSLI/UX-UI-2026-TechTok-Design?node-id=75-433)), has the same frames and links, bound to the `dark/*` variables.
 
 > Prototype versions: v1 (HW07) and v3 (after HW08) are kept as separate copies. The tested v2 differed from v1 only in three HW07 fixes (whole card tappable, progress "18 left today", 48 px Next button) and was not kept as its own copy, because the Figma Starter plan allows only 3 pages per file.
 

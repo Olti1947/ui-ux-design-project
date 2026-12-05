@@ -13,7 +13,7 @@ neptun: P3FEII
 
 - One-page [research plan](../../project/docs/research/research-plan.md), [session script](../../project/docs/research/session-a-script.md) and [note template](../../project/docs/research/notes-template.md).
 - 4 semi-structured interviews (SIM-P1 to SIM-P4). [Anonymized notes](../../project/docs/research/notes-SIM-P1-P4.md).
-- Interview summary, affinity map (28 notes, each labelled quote, observation or interpretation), 3 insights, a persona and a journey map for one task.
+- Interview summary, affinity map (32 notes, each labelled quote, observation or interpretation), 3 insights, a persona and a journey map for one task.
 
 ## Interview summary [SIM]
 
